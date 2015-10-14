@@ -20,4 +20,4 @@ Testing with "Hello IoT.js" http server.
 
 We can make the situation better
 * 80KB heap limit without LCACHE - going well.
- 
+* 80KB heap limit without socket timer - going well. 
