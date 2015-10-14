@@ -11,7 +11,7 @@ It seems like each socket connection requires 2.5KB of jerry heap.
 
 ### HTTP Server
 
-Testing with "Hello IoT.js" http server.
+Testing with "Hello IoT.js" http server. (10/12/2015)
 
 * 70KB heap limit - OUT_OF_MEMORY from start.
 * 75KB heap limit - OUT_OF_MEMORY from first request.
