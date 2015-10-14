@@ -1,5 +1,11 @@
 # Note
 
+## IoT.js API
+
+### IoTjs namespace
+
+I think we need "iotjs" namespaces for modules for IoT.js
+
 ## Memory Consumption
 
 ### Socket connections
@@ -21,3 +27,16 @@ Testing with "Hello IoT.js" http server. (10/12/2015)
 We can make the situation better
 * 80KB heap limit without LCACHE - going well.
 * 80KB heap limit without socket timer - going well. 
+
+## Jerry
+
+### Jerry API
+
+* Run GC
+* MemStat
+
+### Jerry Features
+
+* Stack trace for Exceptions
+* MemStat Categories
+ * To show which type of objects uses how much memory.
