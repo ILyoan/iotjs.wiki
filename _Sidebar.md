@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[Note](Note)**
+
 **About**
 - Roadmap
 - [License](License)
